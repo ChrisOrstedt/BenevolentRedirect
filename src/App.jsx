@@ -11,13 +11,13 @@ let component
     case "/":
       component = <Feed/>
       break
-    case "/pages/feed":
+    case "/feed":
       component = <Feed/>
       break
-    case "/pages/works":
+    case "/works":
       component = <Works/>
       break
-    case "/pages/links":
+    case "/links":
       component = <Links/>
       break
 

@@ -1,3 +1,3 @@
-export default function events() {
+export default function Events() {
   return <h1>events</h1>
 }

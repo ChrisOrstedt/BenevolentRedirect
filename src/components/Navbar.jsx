@@ -1,10 +1,19 @@
 function Navbar() {
+    const path = window.location.pathname
     return ( 
     <nav className ="nav">
-        <a href= "../pages/works"> works </a>
-        <a href= "../pages/links"> links </a>
-        <a href= "../pages/feed"> feed </a>
-        <a href= "../pages/events"> events </a>
+        <li>
+            <a href= "/works"> works </a>
+        </li>
+        <li>
+            <a href= "/links"> links </a>
+        </li>
+        <li>
+            <a href= "/feed"> feed </a>
+        </li>
+        <li>
+            <a href= "/events"> events </a>
+        </li>
     </nav>
     );
 }

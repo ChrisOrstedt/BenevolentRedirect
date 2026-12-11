@@ -23,6 +23,7 @@ body {
     display: flex;
     justify-content: space-evenly;
     padding: 2%;
+    list-style: none;
 }
 
 .nav a {
