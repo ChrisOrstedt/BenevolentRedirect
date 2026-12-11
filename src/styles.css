@@ -1,0 +1,32 @@
+:root {
+    --text-color: rgb(50, 50, 50);
+    --background-color: rgb(120, 120, 120)
+}
+
+@font-face {
+    font-family: "AndaleWoff";
+    src: 
+        url("./assets/fonts/Andale_Mono_V1.woff") format("woff"),
+        url("./assets/fonts/Andale_Mono_V1.woff2") format("woff2");
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    font-family: "AndaleWoff", sans-serif;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.nav {
+    background-color: var(--background-color);
+    display: flex;
+    justify-content: space-evenly;
+    padding: 2%;
+}
+
+.nav a {
+    text-decoration: none;
+    color: var(--text-color);
+
+}
