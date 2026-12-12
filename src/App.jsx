@@ -20,6 +20,9 @@ let component
     case "/links":
       component = <Links/>
       break
+    case "/events":
+      component = <Events/>
+      break
 
   }  
   return (
