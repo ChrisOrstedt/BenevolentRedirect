@@ -1,3 +1,3 @@
 export default function Feed() {
-  return <h1>kill the rich.</h1>
+  return <h1>döda dom rika.</h1>
 }
