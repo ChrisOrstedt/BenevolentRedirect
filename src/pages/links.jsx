@@ -1,3 +1,3 @@
 export default function Links() {
-  return <h1>kill the rich.</h1>
+  return <h1>it's cool.</h1>
 }

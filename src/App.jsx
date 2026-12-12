@@ -2,6 +2,7 @@ import Navbar from './components/Navbar'
 import Feed from './pages/feed'
 import Links from './pages/links'
 import Works from './pages/works'
+import Events from './pages/events'
 
 function App() {
 console.log(window.location)

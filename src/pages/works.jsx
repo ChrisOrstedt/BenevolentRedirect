@@ -1,3 +1,3 @@
 export default function Works() {
-  return <h1>kill the rich.</h1>
+  return <h1>just do it.</h1>
 }
